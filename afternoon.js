@@ -3,7 +3,7 @@
 
   const DEFAULT_NAME = "world";
   const PACKAGE = "testpackage1";
-  const VERSION = "1.0.0";
+  const VERSION = "1.0.1";
 
   function greet(name = DEFAULT_NAME) {
     if (typeof name !== "string") {
