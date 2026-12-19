@@ -22,6 +22,24 @@ namedGreet("Afternoon"); // "Hello, Afternoon!"
 
 The function throws a `TypeError` when the supplied name is not a string.
 
+## Afternoon classic-script runtime
+
+The root `afternoon.js` file is a browser-ready classic script for Afternoon's blocking loader. It registers `greet`, `sum`, and `testpackage1` on `globalThis`.
+
+```html
+<script src="https://afternoon.devs.surf/afternoon.js"></script>
+<script>
+  afternoon.load("critical-dummy/testpackage1@1.0.1");
+  greet("Afternoon");
+</script>
+```
+
+For a release using this entry, publish a new package version with this entry URL:
+
+`https://cdn.jsdelivr.net/gh/critical-dummy/testpackage1@1.0.1/afternoon.js`
+
+The existing `1.0.0` registry entry still points to the ES module at `src/index.js`; use `loadModule()` for that existing version.
+
 ## Run tests
 
 ```sh
