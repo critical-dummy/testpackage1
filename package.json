@@ -10,6 +10,7 @@
   },
   "files": [
     "src",
+    "afternoon.js",
     "README.md",
     "LICENSE"
   ],
